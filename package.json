@@ -1,0 +1,46 @@
+{
+  "name": "cloude-filemanager",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "cd frontend && npm run build",
+    "dist": "npm run build && electron-builder"
+  },
+  "build": {
+    "appId": "com.cloude.filemanager",
+    "productName": "Cloude File Manager",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "backend/**/*",
+      "backend/.env",
+      "frontend/dist/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harishankardansena/Cloude-FileManager.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/harishankardansena/Cloude-FileManager/issues"
+  },
+  "homepage": "https://github.com/harishankardansena/Cloude-FileManager#readme",
+  "devDependencies": {
+    "concurrently": "^10.0.3",
+    "electron": "^42.3.3",
+    "electron-builder": "^26.15.2",
+    "wait-on": "^9.0.10"
+  }
+}
